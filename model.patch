@@ -35,7 +35,7 @@ index 6a0a14a..e69de29 100644
 --+import json
 --+import time
 --+
---+BASE_URL = "https://eatwise-scan.preview.emergentagent.com/api"
+--+BASE_URL = "https://upf-scanner.preview.emergentagent.com/api"
 --+TEST_USER_EMAIL = "testuser@foodscan.com"
 --+TEST_USER_PASSWORD = "SecurePass123!"
 --+NUTELLA_BARCODE = "3017620422003"
@@ -143,7 +143,7 @@ index 6a0a14a..e69de29 100644
 --+import time
 --+from datetime import datetime
 --+
---+BASE_URL = "https://eatwise-scan.preview.emergentagent.com/api"
+--+BASE_URL = "https://upf-scanner.preview.emergentagent.com/api"
 --+FRESH_USER_EMAIL = f"freshuser{int(time.time())}@foodscan.com"
 --+TEST_USER_PASSWORD = "SecurePass123!"
 --+TEST_USER_NAME = "Fresh Test User"
@@ -4782,7 +4782,7 @@ index 6a0a14a..e69de29 100644
 --+import requests
 --+import json
 --+
---+BASE_URL = "https://eatwise-scan.preview.emergentagent.com/api"
+--+BASE_URL = "https://upf-scanner.preview.emergentagent.com/api"
 --+TEST_USER_EMAIL = "testuser@foodscan.com"
 --+TEST_USER_PASSWORD = "SecurePass123!"
 --+NUTELLA_BARCODE = "3017620422003"
